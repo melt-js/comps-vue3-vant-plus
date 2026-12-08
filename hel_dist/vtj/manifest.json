@@ -1,0 +1,13 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-vant-plus",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3VantPlus",
+  "assetsLibrary": "MeltCompsVue3VantPlusMaterial",
+  "components": [
+    "PlusButtonClickLock"
+  ],
+  "material": "2f294cb73da05523/material.js",
+  "hel": "2f294cb73da05523/hel.js",
+  "umd": "2f294cb73da05523/umd.js"
+}
